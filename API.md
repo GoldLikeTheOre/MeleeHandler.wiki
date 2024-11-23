@@ -44,7 +44,16 @@ If a table if given, each swing will deal random damage. The least amount of dam
 
 If CriticalEnabled is true, the second value given will be the critical damage dealt.
 
-### CritSound
+### CritSound: number
 
 The sound that plays when you land a critical hit.
 
+## Module
+
+### MeleeHandler.New(WeaponInfo)
+
+Creates a new Weapon object.
+
+### Weapon:Swing()
+
+Triggers the sword.
